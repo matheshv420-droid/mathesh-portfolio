@@ -77,3 +77,23 @@ p {
 #projects .project p {
   color: #c5ccda;
 }
+
+/* Professional Contact Section */
+
+#contact {
+  background: #0d1425;
+}
+
+#contact p {
+  color: #c5ccda;
+  margin: 12px 0;
+  font-size: 17px;
+}
+
+#contact p:hover {
+  color: #00c8ff;
+}
+
+#contact {
+  border-top: 1px solid #263c5c;
+}

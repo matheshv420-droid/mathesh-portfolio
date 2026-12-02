@@ -44,3 +44,36 @@ p {
   box-shadow: 0 0 20px rgba(0,200,255,0.2);
   transform: translateY(-8px);
 }
+
+/* Professional Projects Section */
+
+#projects {
+  background: #080d1b;
+}
+
+#projects .project {
+  max-width: 600px;
+  padding: 35px;
+  margin: 30px auto;
+  text-align: left;
+  background: linear-gradient(145deg, #17243c, #0c1425);
+  border: 1px solid #263c5c;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+#projects .project:hover {
+  transform: translateY(-8px);
+  border-color: #00c8ff;
+  box-shadow: 0 10px 30px rgba(0,200,255,0.15);
+}
+
+#projects .project h3 {
+  color: #00c8ff;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+#projects .project p {
+  color: #c5ccda;
+}

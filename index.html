@@ -2,97 +2,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mathesh | Portfolio</title>
-  <link rel="stylesheet" href="public/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio - Mathesh</title>
+    <link rel="stylesheet" href="public/style.css">
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
-<header id="header">
-  <a href="#home" class="logo">Mathesh<span>.</span></a>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#work">My Work</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<!-- HEADER -->
+<div id="header">
+    <div class="container">
+        <nav>
+            <h2 class="logo">Mathesh<span>.</span></h2>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
 
-<section id="home" class="hero">
-  <div class="hero-content">
-    <p>HELLO, MY NAME IS</p>
-    <h1>Mathesh <span>V</span></h1>
-    <h2>Web Developer</h2>
-    <p>I love creating beautiful, responsive and user-friendly websites.</p>
-    <a href="#about" class="btn">Discover More</a>
-  </div>
-  <img src="profile.jpg" alt="Mathesh" class="hero-img">
-</section>
-
-<section id="about">
-  <h2>About <span>Me</span></h2>
-  <div class="about-content">
-    <img src="profile.jpg" alt="Mathesh profile">
-    <div>
-      <h3>I'm Mathesh</h3>
-      <p>A passionate student interested in web development, technology and creating modern digital experiences.</p>
-      <div class="tabs">
-        <p><b>Skills</b> — HTML, CSS, JavaScript</p>
-        <p><b>Experience</b> — Personal Projects</p>
-        <p><b>Education</b> — Add your qualification</p>
-      </div>
+        <div class="header-text">
+            <p>Web Developer</p>
+            <h1>Hi, I'm <span>Mathesh</span><br>From India</h1>
+        </div>
     </div>
-  </div>
-</section>
+</div>
 
-<section id="services">
-  <h2>My <span>Services</span></h2>
-  <div class="service-grid">
-    <article class="service-card">
-      <h3>Web Design</h3>
-      <p>Creating clean and attractive website designs.</p>
-    </article>
-    <article class="service-card">
-      <h3>Web Development</h3>
-      <p>Building responsive websites using modern technologies.</p>
-    </article>
-    <article class="service-card">
-      <h3>UI Design</h3>
-      <p>Designing simple and user-friendly interfaces.</p>
-    </article>
-  </div>
-</section>
+<!-- ABOUT -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="profile.jpg" alt="Mathesh Profile">
+            </div>
 
-<section id="work">
-  <h2>My <span>Work</span></h2>
-  <div class="work-grid">
-    <article class="work-card">
-      <h3>Personal Portfolio</h3>
-      <p>A personal website to showcase my skills and work.</p>
-    </article>
-    <article class="work-card">
-      <h3>Library Management System</h3>
-      <p>A project focused on managing library resources.</p>
-    </article>
-    <article class="work-card">
-      <h3>Web Development Project</h3>
-      <p>A website project built using web technologies.</p>
-    </article>
-  </div>
-</section>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>
+                    I am a passionate student interested in web development
+                    and technology. I enjoy learning new skills and creating
+                    websites using HTML, CSS and JavaScript.
+                </p>
 
-<section id="contact">
-  <h2>Contact <span>Me</span></h2>
-  <p>Let's connect and create something great.</p>
-  <p>Email: Add your email address</p>
-  <p>GitHub: github.com/matheshv420-droid</p>
-</section>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
 
-<footer>
-  <p>© 2026 Mathesh V. All Rights Reserved.</p>
-</footer>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Web Development</span><br>HTML, CSS and JavaScript</li>
+                        <li><span>Programming</span><br>Basic programming skills</li>
+                        <li><span>Design</span><br>Website design and UI basics</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Fresher</span><br>Currently learning and building projects</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>College</span><br>Add your course and college details here</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+
+        <div class="services-list">
+            <div>
+                <i class="fas fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Creating clean and attractive website designs.</p>
+                <a href="#contact">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fas fa-crop-alt"></i>
+                <h2>UI/UX Design</h2>
+                <p>Designing simple and user-friendly interfaces.</p>
+                <a href="#contact">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fas fa-mobile-alt"></i>
+                <h2>Web Development</h2>
+                <p>Building responsive websites for different devices.</p>
+                <a href="#contact">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+
+        <div class="work-list">
+            <div class="work">
+                <img src="https://placehold.co/600x400/262626/ffffff?text=Project+1" alt="Project 1">
+                <div class="layer">
+                    <h3>Web Project</h3>
+                    <p>A website project created using HTML and CSS.</p>
+                    <a href="#contact"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="https://placehold.co/600x400/262626/ffffff?text=Project+2" alt="Project 2">
+                <div class="layer">
+                    <h3>Portfolio Website</h3>
+                    <p>My personal portfolio website project.</p>
+                    <a href="#contact"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="https://placehold.co/600x400/262626/ffffff?text=Project+3" alt="Project 3">
+                <div class="layer">
+                    <h3>Web Design</h3>
+                    <p>A responsive website design project.</p>
+                    <a href="#contact"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#portfolio" class="btn">See More</a>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i> Add your email address</p>
+                <p><i class="fas fa-phone-square-alt"></i> Add your phone number</p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+
+                <a href="mycv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © Mathesh. Made with <i class="fas fa-heart"></i></p>
+    </div>
+</div>
 
 <script src="public/script.js"></script>
 </body>

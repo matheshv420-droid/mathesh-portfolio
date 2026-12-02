@@ -14,3 +14,33 @@ p {
     color: black;
     font-size: 18px;
 }
+
+/* Professional Skills Section */
+
+#skills {
+  background: #0d1425;
+}
+
+#skills .cards {
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+#skills .cards div {
+  flex: 1 1 180px;
+  min-width: 150px;
+  padding: 30px 20px;
+  background: linear-gradient(145deg, #17243c, #0c1425);
+  border: 1px solid #263c5c;
+  border-radius: 15px;
+  color: #00c8ff;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+#skills .cards div:hover {
+  border-color: #00c8ff;
+  box-shadow: 0 0 20px rgba(0,200,255,0.2);
+  transform: translateY(-8px);
+}
